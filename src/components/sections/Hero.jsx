@@ -5,7 +5,13 @@ import { motion, useMotionValue, useSpring, useTransform, AnimatePresence } from
 import EarthCanvas from '../3d/Earth'
 gsap.registerPlugin(ScrollTrigger)
 
-const ROLES = ["BACKEND ENGINEER", "AI DEVELOPER", "FULL STACK ENGINEER"]
+const ROLES = [
+    "Data Analytics Professional",
+    "Business Intelligence Enthusiast",
+    "Data Quality Specialist",
+    "AI-Powered Analytics Developer",
+    "Data Engineering Enthusiast",
+]
 
 // Magnetic Button Component
 function MagneticButton({ children, className, href }) {
@@ -138,35 +144,50 @@ export default function Hero() {
 
                 {/* Typography Block */}
                 <div className="hero-title-group flex flex-col items-start">
+                    <div className="hero-availability-badge mb-5 inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-[#0096ff]/30 bg-[#0096ff]/10 text-xs font-mono tracking-wider uppercase text-[var(--text)]">
+                        <span className="w-2 h-2 rounded-full bg-[#22c55e] shadow-[0_0_8px_#22c55e]" />
+                        <span>Open to Data &amp; Analytics Opportunities | UAE</span>
+                    </div>
+
                     <h1 className="flex flex-col items-start gap-2 m-0 p-0 pointer-events-none">
                         <span className="hero-solid-text font-heading tracking-tighter uppercase block flex">{splitText("PRATIK")}</span>
                         <span className="hero-glass-text font-heading tracking-tighter uppercase block pointer-events-auto flex">{splitText("SUTAR")}</span>
                     </h1>
 
-                    <div className="hero-role-wrap mt-8 h-[30px] overflow-hidden flex items-start justify-start">
+                    <p className="mt-5 text-xs sm:text-sm font-mono uppercase tracking-[0.18em] text-[var(--muted)]">
+                        Data Analytics <span className="text-[#0096ff]">|</span> Business Intelligence <span className="text-[#0096ff]">|</span> Data Quality
+                    </p>
+
+                    <div className="hero-role-wrap mt-4 min-h-[34px] overflow-hidden flex items-start justify-start">
                         <AnimatePresence mode="wait">
                             <motion.div
                                 key={roleIdx}
                                 initial={{ y: 20, opacity: 0 }}
                                 animate={{ y: 0, opacity: 1 }}
                                 exit={{ y: -20, opacity: 0 }}
-                                transition={{ duration: 0.5, ease: "easeOut" }}
-                                className="text-xl md:text-2xl font-mono text-[#0096ff] tracking-[0.2em]"
+                                transition={{ duration: 0.45, ease: "easeOut" }}
+                                className="text-lg md:text-2xl font-mono text-[#0096ff] tracking-[0.1em]"
                             >
                                 {ROLES[roleIdx]}
                             </motion.div>
                         </AnimatePresence>
                     </div>
 
-                    <p className="hero-sub-statement mt-6 max-w-2xl text-[var(--muted)] text-base md:text-lg leading-relaxed font-sans">
-                        I build scalable backend platforms, intelligent AI systems, automation workflows, and digital products that <br className="hidden md:block" />
-                        <span className="hero-gradient-text font-bold text-xl italic font-serif">transform ideas into impactful software.</span>
+                    <p className="hero-sub-statement mt-5 max-w-2xl text-[var(--muted)] text-base md:text-lg leading-relaxed font-sans">
+                        Computer Science graduate with hands-on experience in data analytics, business intelligence, data quality, operational analytics, and backend development. Passionate about transforming complex datasets into actionable business insights and building{' '}
+                        <span className="hero-gradient-text font-bold italic font-serif">AI-powered analytical solutions.</span>
                     </p>
 
                     {/* CTAs */}
-                    <div className="hero-ctas mt-10 flex flex-wrap items-start justify-start gap-6">
-                        <MagneticButton href="#contact" className="btn-glass-primary">
-                            Let's Connect <span className="text-xl leading-none">→</span>
+                    <div className="hero-ctas mt-8 flex flex-wrap items-center justify-start gap-4">
+                        <MagneticButton href="#projects" className="btn-glass-primary">
+                            View Projects <span className="text-xl leading-none">→</span>
+                        </MagneticButton>
+                        <MagneticButton href="#resume" className="btn-glass-secondary">
+                            Download Resume ↓
+                        </MagneticButton>
+                        <MagneticButton href="#contact" className="btn-glass-secondary">
+                            Contact Me
                         </MagneticButton>
                     </div>
                 </div>

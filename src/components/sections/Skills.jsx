@@ -1,22 +1,26 @@
-import { useRef } from 'react'
-import { SKILL_GROUPS, AI_STACK_GROUPS } from '../../data/skills'
+import { useEffect, useRef } from 'react'
+import gsap from 'gsap'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { SKILL_GROUPS } from '../../data/skills'
 import { useThemeContext } from '../../context/ThemeContext'
 
+gsap.registerPlugin(ScrollTrigger)
+
 /**
- * Premium Glassy Tech Pill.
+ * Glassy Tech Pill consistent with existing portfolio design.
  */
 function TechPill({ tech, theme }) {
-    const showImg = tech.icon
+    const showImg = Boolean(tech.icon)
     const imgStyle = showImg && tech.invert
         ? { filter: theme === 'dark' ? 'invert(1) brightness(1.8)' : 'none' }
         : {}
 
     return (
-        <div className="tech-pill">
+        <div className="tech-pill tech-pill-compact">
             {showImg ? (
                 <img className="tech-pill-icon" src={tech.icon} alt={tech.name} loading="lazy" style={imgStyle} />
             ) : (
-                <span className="tech-pill-fallback" style={{ color: tech.color || 'var(--red)' }}>
+                <span className="tech-pill-fallback" style={{ color: tech.color || '#0096ff' }}>
                     {tech.letter || tech.name.slice(0, 2).toUpperCase()}
                 </span>
             )}
@@ -26,22 +30,31 @@ function TechPill({ tech, theme }) {
 }
 
 /**
- * Modern Skills Section — Continuous Infinite Marquee.
- * - Glassy aesthetic.
- * - Side-faded/misted edges.
- * - CSS-driven continuous animation.
+ * Technical Skills Section — Organized into 5 professional categories.
  */
 export default function Skills() {
     const { theme } = useThemeContext()
     const containerRef = useRef(null)
 
-    // Flatten all skills and divide into 3 rows for a dense view
-    const allSkills = [...SKILL_GROUPS.flatMap(g => g.techs), ...AI_STACK_GROUPS.flatMap(g => g.techs)]
+    useEffect(() => {
+        if (!containerRef.current) return
+        const ctx = gsap.context(() => {
+            gsap.from('.skill-cat-card', {
+                y: 28,
+                opacity: 0,
+                duration: 0.7,
+                stagger: 0.08,
+                ease: 'power3.out',
+                scrollTrigger: {
+                    trigger: '.skills-categories-grid',
+                    start: 'top 88%',
+                    once: true,
+                }
+            })
+        }, containerRef)
 
-    // Sort slightly so rows look balanced
-    const row1 = allSkills.slice(0, Math.ceil(allSkills.length / 3))
-    const row2 = allSkills.slice(Math.ceil(allSkills.length / 3), Math.ceil(2 * allSkills.length / 3))
-    const row3 = allSkills.slice(Math.ceil(2 * allSkills.length / 3))
+        return () => ctx.revert()
+    }, [])
 
     return (
         <section className="section-wrap" id="skills" ref={containerRef}>
@@ -49,29 +62,28 @@ export default function Skills() {
                 <div className="section-head">
                     <span className="section-num">02</span>
                     <h2 className="section-heading">
-                        MY <span>TECH STACK</span>
+                        TECHNICAL <span>SKILLS</span>
                     </h2>
                 </div>
 
-                <div className="skills-pills-container">
-                    {/* Row 1: Left */}
-                    <div className="pill-row row-left">
-                        {[...row1, ...row1, ...row1].map((tech, i) => (
-                            <TechPill key={`r1-${i}`} tech={tech} theme={theme} />
-                        ))}
-                    </div>
-                    {/* Row 2: Right */}
-                    <div className="pill-row row-right">
-                        {[...row2, ...row2, ...row2].map((tech, i) => (
-                            <TechPill key={`r2-${i}`} tech={tech} theme={theme} />
-                        ))}
-                    </div>
-                    {/* Row 3: Left */}
-                    <div className="pill-row row-left">
-                        {[...row3, ...row3, ...row3].map((tech, i) => (
-                            <TechPill key={`r3-${i}`} tech={tech} theme={theme} />
-                        ))}
-                    </div>
+                <div className="skills-categories-grid">
+                    {SKILL_GROUPS.map((group) => (
+                        <div
+                            key={group.num}
+                            className="skill-cat-card"
+                            style={{ '--cat-accent': group.accent }}
+                        >
+                            <div className="skill-cat-header">
+                                <span className="skill-cat-num">{group.num}</span>
+                                <h3 className="skill-cat-title">{group.title}</h3>
+                            </div>
+                            <div className="skill-cat-pills">
+                                {group.techs.map((tech) => (
+                                    <TechPill key={tech.name} tech={tech} theme={theme} />
+                                ))}
+                            </div>
+                        </div>
+                    ))}
                 </div>
             </div>
         </section>

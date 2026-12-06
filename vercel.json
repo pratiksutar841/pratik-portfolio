@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/((?!assets/|planet/|Pratik_Sutar_Photo\\.png|Pratik_Sutar_Data_Analytics_UAE\\.pdf|vite\\.svg).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

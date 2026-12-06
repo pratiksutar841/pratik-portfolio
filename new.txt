@@ -1,0 +1,398 @@
+Act as a senior frontend developer, UI/UX designer, and professional portfolio optimization expert.
+
+I want you to update my existing personal portfolio website to reflect my latest professional experience, technical skills, projects, and career objectives.
+
+Existing portfolio:
+https://pratik-portfolio-flame.vercel.app/
+
+GitHub:
+https://github.com/pratiksutar841
+
+My primary career focus is now Data Analytics, Business Intelligence, Data Quality, Data Operations, Data Engineering, and AI-Powered Analytics. Do not restrict my professional identity to only Data Analyst or Full Stack Developer roles.
+
+## 1. IMPORTANT INSTRUCTIONS
+
+- First, inspect the entire existing project structure and source code.
+- Preserve the existing premium UI, theme, layout, animations, color palette, and responsive design.
+- Do not rebuild the website from scratch.
+- Update all outdated information throughout the website.
+- Remove duplicate and inconsistent information.
+- Ensure the portfolio is professional and suitable for recruiters in the UAE and international job markets.
+- Do not fabricate experience, certifications, achievements, project links, or technical capabilities.
+
+## 2. UPDATE HERO SECTION
+
+Name:
+Pratik Sutar
+
+Professional headline:
+Data Analytics | Business Intelligence | Data Quality
+
+If the website uses animated or rotating professional titles, use:
+
+- Data Analytics Professional
+- Business Intelligence Enthusiast
+- Data Quality Specialist
+- AI-Powered Analytics Developer
+- Data Engineering Enthusiast
+
+Hero description:
+
+Computer Science graduate with hands-on experience in data analytics, business intelligence, data quality, operational analytics, and backend development. Passionate about transforming complex datasets into actionable business insights and building AI-powered analytical solutions.
+
+Primary buttons:
+
+- View Projects
+- Download Resume
+- Contact Me
+
+Availability:
+Open to Data & Analytics Opportunities | UAE
+
+## 3. UPDATE ABOUT ME SECTION
+
+I am a Computer Science graduate (2025) with practical experience in data analytics, data quality, business intelligence, backend development, and AI-powered analytical solutions.
+
+Currently, I work as a Catalog Specialist supporting Amazon Operations at Apidel Technologies, where I process 200+ cases daily while maintaining a 95% quality score.
+
+Previously, I worked at Markytics.AI, contributing to data ingestion workflows handling 50,000+ daily records and improving SQL query performance by 35%.
+
+My technical expertise includes Python, SQL, Power BI, Tableau, Advanced Excel, predictive analytics, data visualization, and AI integration.
+
+I am interested in leveraging data and technology to solve real-world business problems and deliver measurable business value.
+
+## 4. UPDATE PROFESSIONAL EXPERIENCE
+
+Display experiences in reverse chronological order.
+
+### Catalog Specialist – Amazon Operations
+
+Company: Apidel Technologies
+
+Duration: August 2026 – Present
+
+Employment Type: Contract
+
+Responsibilities:
+
+- Process and analyze 200+ catalog-related cases daily.
+- Maintain a 95% quality score through data validation and accuracy checks.
+- Identify catalog data inconsistencies and support data quality improvements.
+- Utilize AI-enabled internal tools for data verification and operational workflows.
+- Support data integrity and operational efficiency.
+
+Skills:
+
+Data Quality, Data Validation, Data Operations, Operational Analytics, AI-Enabled Tools, Data Verification.
+
+### Backend Developer Intern
+
+Company: Markytics.AI
+
+Duration: June 2025 – June 2026
+
+Responsibilities:
+
+- Contributed to Smart Collect 2.0, a production-grade data platform.
+- Developed data ingestion APIs using Django and REST Framework.
+- Worked with MySQL databases handling 50,000+ daily records.
+- Improved SQL query performance by 35% through database optimization.
+- Supported data processing workflows and dashboard performance improvements.
+
+Skills:
+
+Python, SQL, Django, REST APIs, MySQL, Data Ingestion, Database Optimization.
+
+### Python Full Stack Developer Intern
+
+Company: QSpiders
+
+Duration: February 2025 – June 2025
+
+Responsibilities:
+
+- Developed full-stack applications using Python and Django.
+- Worked with REST APIs, database integration, and authentication.
+- Implemented backend logic for dynamic data processing.
+- Automated backend workflows using Python scripts.
+
+Skills:
+
+Python, Django, SQL, REST APIs, HTML, CSS, JavaScript.
+
+IMPORTANT: Remove CodePlaced internship completely from every section of the website. Remove any outdated experience dates and incorrect employment information.
+
+## 5. UPDATE FEATURED PROJECTS
+
+Add the following two projects at the top of the Projects section.
+
+### PROJECT 1 – Insight360 AI
+
+Full Title:
+Insight360 AI – Business Intelligence & Predictive Analytics Platform
+
+Duration:
+November 2026 – December 2026
+
+Category:
+Data Analytics | Business Intelligence | Artificial Intelligence
+
+Featured: Yes
+
+Description:
+
+An AI-powered business intelligence and predictive analytics platform designed to transform raw datasets into actionable business insights across nine industry domains.
+
+Key Features:
+
+- Multi-industry analytics supporting nine industry domains.
+- Automated data cleaning and data quality assessment.
+- Exploratory Data Analysis (EDA).
+- Interactive business intelligence dashboards.
+- Automated KPI generation and visualization.
+- Time-series forecasting and predictive analytics.
+- Trend analysis and anomaly detection.
+- Customer segmentation using K-Means clustering.
+- What-if scenario analysis.
+- AI-powered conversational data analytics.
+- Automated business reporting.
+
+Technology Stack:
+
+Python, Pandas, NumPy, Streamlit, Plotly, Scikit-learn, Statsmodels, Google Gemini API.
+
+GitHub Repository:
+https://github.com/pratiksutar841/Insight360-AI-Business-Intelligence-Platform
+
+Add a functional View GitHub button.
+
+Use an actual project screenshot from available project assets if one exists. Otherwise, use a clearly labeled conceptual illustration rather than presenting a fabricated screenshot as the real application.
+
+Add a Live Demo button only if a valid deployment URL is available.
+
+Make this the primary flagship project.
+
+### PROJECT 2 – AI Company Research Assistant
+
+Duration:
+June 2026 – July 2026
+
+Category:
+Artificial Intelligence | Business Research | Data Analysis
+
+Featured: Yes
+
+Description:
+
+An AI-powered research assistant designed to support company research, business information analysis, and structured research insights.
+
+Key Features:
+
+- AI-assisted company research.
+- Business information analysis.
+- Structured research insights.
+- Automated research assistance.
+
+Inspect the existing project files and available GitHub repository information to identify the actual technology stack, features, and repository URL.
+
+Do not invent missing technical details or links.
+
+## 6. EXISTING PROJECTS
+
+Retain relevant existing projects, but prioritize projects related to data analytics, business intelligence, artificial intelligence, and machine learning.
+
+Suggested project display order, where the projects exist:
+
+1. Insight360 AI
+2. AI Company Research Assistant
+3. Market Entry Analysis – ABG Motors
+4. HR Analytics – Employee Attrition
+5. Myntra Review Scraper & Analytics
+6. Sensor Fault Detection System
+
+Move unrelated full-stack projects to a separate category instead of deleting valid projects unnecessarily.
+
+Add project category filters if compatible with the existing design:
+
+- All Projects
+- Data Analytics
+- Business Intelligence
+- Artificial Intelligence
+- Machine Learning
+- Backend Development
+
+## 7. UPDATE TECHNICAL SKILLS
+
+Organize skills into professional categories.
+
+Programming & Querying:
+- Python
+- SQL
+- Java
+
+Data Analytics & Business Intelligence:
+- Power BI
+- Tableau
+- Advanced Excel
+- Pandas
+- NumPy
+- Plotly
+- Exploratory Data Analysis
+- Data Cleaning
+- Data Visualization
+- KPI Reporting
+- Data Quality & Validation
+- Statistical Analysis
+
+Artificial Intelligence & Machine Learning:
+- Scikit-learn
+- Statsmodels
+- Google Gemini API
+- Generative AI
+- Predictive Analytics
+- Time-Series Forecasting
+- Anomaly Detection
+- Classification
+- Regression
+- Clustering
+
+Data Engineering & Databases:
+- MySQL
+- SQL Server
+- ETL Workflows
+- Data Modeling
+- SQL Optimization
+- Data Ingestion
+- API Integration
+
+Backend & Development Tools:
+- Django
+- REST APIs
+- FastAPI
+- Streamlit
+- Git
+- GitHub
+- Jupyter Notebook
+- Docker
+
+Use professional skill icons and badges consistent with the existing website design.
+
+Avoid arbitrary skill percentage bars such as Python 95% or SQL 90%, unless supported by a formal assessment.
+
+## 8. ADD PROFESSIONAL ACHIEVEMENTS
+
+Create or update the achievement counters using the following verified metrics:
+
+- 200+ Daily Cases Processed
+- 95% Quality Score
+- 50K+ Daily Records Handled
+- 35% SQL Performance Improvement
+- 9 Industry Domains Supported by Insight360 AI
+
+Ensure each metric is correctly associated with its relevant professional experience or project.
+
+Do not combine unrelated metrics in a misleading manner.
+
+## 9. UPDATE CERTIFICATIONS
+
+Prioritize the following certifications:
+
+- Oracle Cloud Infrastructure 2025 Certified Data Science Professional
+- Career Essentials in Data Analysis – Microsoft & LinkedIn
+- Deloitte Data Analytics Job Simulation – Forage
+
+Retain other genuine existing certifications with their correct names and credential links.
+
+## 10. EDUCATION
+
+Bachelor of Engineering – Computer Science
+
+University: Visvesvaraya Technological University (VTU)
+
+Graduation Year: 2025
+
+Aggregate: 86%
+
+## 11. UPDATE CONTACT SECTION
+
+Email:
+pratiksutar841@gmail.com
+
+LinkedIn:
+https://linkedin.com/in/pratik-sutar-
+
+GitHub:
+https://github.com/pratiksutar841
+
+Career Availability:
+Open to Data & Analytics Opportunities
+
+Preferred Job Market:
+United Arab Emirates (UAE)
+
+Do not imply that I currently reside in the UAE.
+
+## 12. UPDATE RESUME DOWNLOAD
+
+Update the resume download button to use my latest resume PDF.
+
+If the updated PDF is not available in the project directory, tell me exactly where to place it and which filename to use.
+
+Do not generate a resume containing invented information.
+
+## 13. UPDATE SEO AND METADATA
+
+Browser Title:
+
+Pratik Sutar | Data Analytics, Business Intelligence & AI
+
+Meta Description:
+
+Computer Science graduate and data professional experienced in data analytics, business intelligence, data quality, Python, SQL, Power BI, and AI-powered predictive analytics. Explore professional experience, projects, and technical skills.
+
+Update relevant Open Graph metadata and social sharing information.
+
+SEO keywords:
+
+- Pratik Sutar
+- Data Analytics
+- Data Analyst
+- Business Intelligence
+- Data Quality
+- Data Operations
+- Data Engineering
+- Python
+- SQL
+- Power BI
+- Predictive Analytics
+- UAE Data Jobs
+
+## 14. UI/UX AND PERFORMANCE
+
+- Maintain the existing professional visual identity.
+- Ensure excellent mobile, tablet, and desktop responsiveness.
+- Keep typography, spacing, colors, and icons consistent.
+- Highlight the latest experience and flagship projects.
+- Optimize image loading and website performance.
+- Ensure accessible text contrast and keyboard navigation.
+- Check all navigation links, social links, and project buttons.
+- Remove broken links and outdated information.
+- Avoid unnecessary animations that reduce performance.
+
+## 15. FINAL VALIDATION
+
+After implementing the changes:
+
+- Run the project locally.
+- Check for build errors, console errors, and broken links.
+- Verify all experience dates and project descriptions.
+- Verify mobile responsiveness.
+- Ensure the resume download button works.
+- Run the production build.
+- Provide a summary of all modified files.
+- Identify any missing information or assets that require my input.
+- Ensure the project remains compatible with Vercel deployment.
+
+Do not merely provide suggestions or sample code. Implement the updates directly in the existing project files while preserving the existing design.
+
+Do not deploy or push changes to GitHub without my approval.

@@ -2,213 +2,308 @@
 // This file intentionally uses .jsx extension.
 
 export const MODAL_DATA = {
-    'modal-research': {
-        num: '[ CASE STUDY — 01 ]',
-        titleText: <>AI RESEARCH<br /><span>ASSISTANT</span></>,
-        tags: ['FastAPI', 'Python', 'Next.js', 'Tailwind', 'OpenRouter', 'Serper.dev', 'ReportLab'],
+    'modal-insight360': {
+        num: '[ FLAGSHIP CASE STUDY — 01 · NOV 2026 – DEC 2026 ]',
+        titleText: <>INSIGHT360 <span>AI</span></>,
+        tags: ['Python', 'Pandas', 'NumPy', 'Streamlit', 'Plotly', 'Scikit-learn', 'Statsmodels', 'Google Gemini API'],
         problem: (
             <>
-                Needed a comprehensive platform to automate deep company research, compiling data from websites, news, and search engines into <em>AI-synthesized PDF reports</em> and automatically delivering them via Discord.
+                Business teams often struggle with fragmented spreadsheets and slow manual reporting. <em>Insight360 AI</em> unifies automated data quality checks, interactive BI dashboards, predictive forecasting, and conversational AI analytics across <em>nine industry domains</em>.
             </>
         ),
         constraints: [
-            'Concurrent web crawling and scraping without blocks',
-            'Streaming AI synthesis for fast feedback',
-            'Dynamic PDF generation with ReportLab',
-            'Seamless integration with OpenRouter and Discord',
+            'Automated data cleaning and data quality assessment across varied schemas',
+            'Multi-industry KPI generation supporting nine distinct domains',
+            'Time-series forecasting, anomaly detection, and K-Means customer segmentation',
+            'What-if scenario modeling paired with conversational Gemini AI analytics',
         ],
-        archTitle: 'DATA PIPELINE',
+        archTitle: 'BI & PREDICTIVE ANALYTICS PIPELINE',
         archFlow: [
-            { label: 'USER INPUT', red: true },
-            { label: 'FASTAPI BACKEND' },
-            { label: 'CRAWLERS & SERPER', red: true },
-            { label: 'OPENROUTER AI' },
-            { label: 'PDF GENERATOR' },
-            { label: 'DISCORD WEBHOOK', red: true },
+            { label: 'RAW DATASET', red: true },
+            { label: 'DATA CLEANING & DQ CHECK' },
+            { label: 'AUTOMATED EDA & KPIs', red: true },
+            { label: 'FORECASTING & CLUSTERING' },
+            { label: 'GEMINI AI ANALYST' },
+            { label: 'BI DASHBOARD & REPORTS', green: true },
+        ],
+        decisions: [
+            {
+                q: 'Unified Analytics & Forecasting Stack',
+                a: 'Combined Pandas/NumPy data pipelines with Statsmodels time-series forecasting and Scikit-learn K-Means clustering so descriptive BI and predictive modeling work seamlessly in one Streamlit + Plotly workspace.',
+            },
+            {
+                q: 'Conversational BI Layer',
+                a: 'Integrated Google Gemini API to let stakeholders ask plain-language questions about KPIs, anomalies, and what-if scenarios alongside automated business report generation.',
+            },
+        ],
+        quality: [
+            'Automated data quality profiling before downstream modeling and visualization',
+            'Anomaly detection and trend diagnostics across nine industry templates',
+            'Interactive Plotly dashboards with automated KPI & executive summary outputs',
+        ],
+        metrics: [
+            { num: '9', lbl: 'Industry Domains' },
+            { num: 'EDA + ML', lbl: 'Forecasting & K-Means' },
+            { num: 'Gemini AI', lbl: 'Conversational BI' },
+        ],
+        outcomes: [
+            'Transforms raw datasets into clean data profiles, KPIs, forecasts, and executive business reports.',
+            'Combines interactive BI, anomaly detection, customer segmentation, and what-if scenario analysis in one platform.',
+        ],
+        links: [
+            { lbl: 'VIEW GITHUB', url: 'https://github.com/pratiksutar841/Insight360-AI-Business-Intelligence-Platform' },
+        ],
+    },
+
+    'modal-research': {
+        num: '[ FEATURED CASE STUDY — 02 · JUN 2026 – JUL 2026 ]',
+        titleText: <>AI COMPANY<br /><span>RESEARCH ASSISTANT</span></>,
+        tags: ['Python', 'FastAPI', 'Next.js', 'Tailwind CSS', 'OpenRouter', 'Serper.dev', 'ReportLab'],
+        problem: (
+            <>
+                Needed a comprehensive platform to support <em>company research and business information analysis</em>, compiling data from websites, news, and search engines into <em>structured research insights</em> and synthesized PDF reports.
+            </>
+        ),
+        constraints: [
+            'Concurrent web crawling and search integration via Serper.dev',
+            'Streaming AI synthesis for fast analytical feedback',
+            'Structured PDF report generation with ReportLab',
+            'Provider-flexible LLM orchestration using OpenRouter',
+        ],
+        archTitle: 'RESEARCH SYNTHESIS PIPELINE',
+        archFlow: [
+            { label: 'COMPANY QUERY', red: true },
+            { label: 'FASTAPI ORCHESTRATOR' },
+            { label: 'CRAWLERS & SERPER.DEV', red: true },
+            { label: 'OPENROUTER SYNTHESIS' },
+            { label: 'REPORTLAB PDF' },
+            { label: 'NEXT.JS DASHBOARD', green: true },
         ],
         decisions: [
             {
                 q: 'LLM Integration Strategy',
-                a: 'Used OpenRouter to easily switch between top-tier LLMs for synthesis, ensuring the highest quality report generation without being locked into a single provider.',
+                a: 'Used OpenRouter to switch across LLMs for structured synthesis, improving research consistency without vendor lock-in.',
             },
             {
                 q: 'Frontend Architecture',
-                a: 'Chose Next.js App Router with Tailwind CSS v4 for a highly responsive, modern dashboard, featuring a real-time status tracker for the research process.',
+                a: 'Built with Next.js App Router and Tailwind CSS to deliver live research progress tracking and structured business insight views.',
             },
         ],
         quality: [
-            'Robust error handling and rate-limiting for crawlers',
-            'Live-streaming LLM responses directly to the frontend',
-            'Asynchronous task orchestrator (ResearchManager) for non-blocking execution',
+            'Error handling and rate-limiting across concurrent web crawlers',
+            'Live-streaming synthesis updates directly to the Next.js interface',
+            'Asynchronous orchestration for non-blocking research execution',
         ],
         metrics: [
-            { num: '100%', lbl: 'Automated' },
-            { num: 'AI', lbl: 'Synthesized' },
-            { num: 'PDF', lbl: 'Reports' },
+            { num: 'AI', lbl: 'Company Research' },
+            { num: 'PDF', lbl: 'Synthesized Reports' },
+            { num: 'Live', lbl: 'Deployed App' },
         ],
         outcomes: [
-            'Reduced company research time from hours to minutes.',
-            'Created a scalable architecture that can easily integrate more data sources.',
+            'Accelerated company research and business intelligence gathering into structured, exportable reports.',
+            'Delivered an end-to-end automated research workflow deployed on Vercel.',
         ],
         links: [
-            { lbl: 'VISIT LIVE APP', url: 'https://company-research-assistant-azure.vercel.app' },
-            { lbl: 'GITHUB REPO', url: 'https://github.com/pratiksutar841/Company-Research-Assistant' },
+            { lbl: 'LIVE DEMO', url: 'https://company-research-assistant-azure.vercel.app' },
+            { lbl: 'VIEW GITHUB', url: 'https://github.com/pratiksutar841/Company-Research-Assistant' },
         ],
     },
 
-    'modal-recruitment': {
-        num: '[ CASE STUDY — 02 ]',
-        titleText: <>AI RECRUITMENT<br /><span>SYSTEM</span></>,
-        tags: ['Streamlit', 'Phidata', 'Python', 'OpenAI', 'Anthropic', 'Zoom API'],
+    'modal-scraper': {
+        num: '[ CASE STUDY — 03 ]',
+        titleText: <>MYNTRA REVIEW<br /><span>SCRAPER &amp; ANALYTICS</span></>,
+        tags: ['Python', 'Streamlit', 'Selenium', 'BeautifulSoup', 'VADER NLP', 'Plotly', 'MongoDB'],
         problem: (
             <>
-                HR teams faced significant bottlenecks evaluating hundreds of resumes. Needed an <em>intelligent multi-agent assistant</em> to automate resume screening, candidate communication, and interview scheduling.
+                Needed an end-to-end pipeline to extract customer reviews from Myntra, persist structured records in MongoDB, and surface <em>customer sentiment and product insights</em> via an interactive analytics dashboard.
             </>
         ),
         constraints: [
-            'Accurate parsing of diverse PDF resume formats',
-            'Context-aware email generation for accept/reject scenarios',
-            'Automated Zoom meeting generation with timezones',
-            'Orchestration of multiple specialized AI agents',
+            'Automated extraction of product titles, pricing, and customer reviews',
+            'Local VADER NLP sentiment classification without external paid LLM calls',
+            'Fast dashboard reloads using Streamlit caching over MongoDB storage',
+            'Interactive breakdown of positive, neutral, and negative sentiment',
+        ],
+        archTitle: 'SCRAPING & SENTIMENT PIPELINE',
+        archFlow: [
+            { label: 'PRODUCT QUERY', red: true },
+            { label: 'SELENIUM CRAWLER' },
+            { label: 'BEAUTIFULSOUP PARSER', red: true },
+            { label: 'VADER NLP ENGINE' },
+            { label: 'MONGODB CLUSTER' },
+            { label: 'PLOTLY DASHBOARD', green: true },
+        ],
+        decisions: [
+            {
+                q: 'Sentiment Analysis Strategy',
+                a: 'Implemented NLTK VADER Sentiment Analysis to score reviews locally as Positive, Neutral, or Negative with deterministic performance.',
+            },
+            {
+                q: 'Performance Optimization',
+                a: 'Leveraged Streamlit caching and MongoDB persistence so repeat product queries load directly from stored datasets.',
+            },
+        ],
+        quality: [
+            'Automated headless browser scraping with structured HTML parsing',
+            'Interactive Plotly visualizations for rating and sentiment distributions',
+            'End-to-end integration from raw extraction to cloud MongoDB storage',
+        ],
+        metrics: [
+            { num: 'NLP', lbl: 'VADER Sentiment' },
+            { num: 'ETL', lbl: 'Automated Scraping' },
+            { num: 'BI', lbl: 'Plotly Dashboards' },
+        ],
+        outcomes: [
+            'Converted unstructured e-commerce review pages into structured sentiment metrics and visual insights.',
+        ],
+        links: [
+            { lbl: 'VIEW GITHUB', url: 'https://github.com/pratiksutar841/Myntra-Review-Scrapper' },
+        ],
+    },
+
+    'modal-sensor': {
+        num: '[ CASE STUDY — 04 ]',
+        titleText: <>SENSOR FAULT<br /><span>DETECTION SYSTEM</span></>,
+        tags: ['Python', 'Scikit-learn', 'Isolation Forest', 'Random Forest', 'Pandas', 'NumPy'],
+        problem: (
+            <>
+                Industrial sensor streams generate high-volume readings where undetected anomalies cause equipment downtime and noisy alerts. Built an <em>end-to-end machine learning pipeline</em> to detect sensor faults accurately at scale.
+            </>
+        ),
+        constraints: [
+            'Handling 500,000+ sensor data points with class imbalance and noise',
+            'Combining unsupervised anomaly detection with supervised fault classification',
+            'Minimizing false-positive alerts without missing critical fault events',
+        ],
+        archTitle: 'ML FAULT DETECTION PIPELINE',
+        archFlow: [
+            { label: '500K+ SENSOR POINTS', red: true },
+            { label: 'DATA CLEANING & PREP' },
+            { label: 'ISOLATION FOREST', red: true },
+            { label: 'RANDOM FOREST' },
+            { label: 'FAULT CLASSIFICATION', green: true },
+        ],
+        decisions: [
+            {
+                q: 'Hybrid Detection Approach',
+                a: 'Paired Isolation Forest for anomaly isolation with Random Forest for robust fault classification, balancing recall with reduced false alarms.',
+            },
+        ],
+        quality: [
+            'Evaluated across 500,000+ sensor readings',
+            'Achieved ~90% detection accuracy while cutting false positives by 50%',
+        ],
+        metrics: [
+            { num: '500K+', lbl: 'Sensor Points' },
+            { num: '~90%', lbl: 'Detection Accuracy' },
+            { num: '-50%', lbl: 'False Positives' },
+        ],
+        outcomes: [
+            'Delivered reliable fault detection with ~90% accuracy and a 50% reduction in false positives.',
+        ],
+        links: [],
+    },
+
+    'modal-recruitment': {
+        num: '[ CASE STUDY — 05 ]',
+        titleText: <>AI RECRUITMENT<br /><span>SYSTEM</span></>,
+        tags: ['Python', 'Streamlit', 'Phidata', 'OpenAI', 'Anthropic', 'Zoom API'],
+        problem: (
+            <>
+                HR teams faced bottlenecks evaluating high volumes of resumes. Built an <em>intelligent multi-agent workflow</em> to automate resume screening, candidate communication, and interview scheduling.
+            </>
+        ),
+        constraints: [
+            'Consistent parsing across varied PDF resume layouts',
+            'Context-aware candidate emails for shortlisted and rejected profiles',
+            'Automated Zoom meeting scheduling with timezone support',
+            'Orchestration of specialized Phidata agents',
         ],
         archTitle: 'AGENT WORKFLOW',
         archFlow: [
-            { label: 'USER (STREAMLIT)', red: true },
+            { label: 'STREAMLIT UI', red: true },
             { label: 'RESUME ANALYZER' },
-            { label: 'DECISION LOGIC', red: true },
+            { label: 'THRESHOLD LOGIC', red: true },
             { label: 'EMAIL AGENT' },
             { label: 'SCHEDULER AGENT' },
             { label: 'ZOOM API', green: true },
         ],
         decisions: [
             {
-                q: 'Multi-Agent vs Single LLM Prompt',
-                a: 'Implemented a multi-agent architecture using Phidata. Separating concerns (Analyzer, Emailer, Scheduler) significantly improved reliability and allowed for specialized prompts per persona.',
+                q: 'Multi-Agent Architecture',
+                a: 'Separated concerns across Analyzer, Emailer, and Scheduler agents using Phidata for higher reliability and clearer prompt specialization.',
             },
             {
-                q: 'LLM Model Agnosticism',
-                a: 'Designed the system to support multiple providers (OpenAI, Anthropic, Mistral) so users can balance cost versus performance without changing application code.',
+                q: 'Model Flexibility',
+                a: 'Supported multiple LLM providers (OpenAI, Anthropic) to balance cost and screening quality.',
             },
         ],
         quality: [
-            'Tested against a diverse dataset of 100+ resume formats for parsing accuracy',
-            'Robust API error handling and retries for Zoom integrations',
-            'State persistence in Streamlit for seamless workflow transitions',
+            'Tested across diverse resume PDF formats for extraction consistency',
+            'API error handling for Zoom interview scheduling',
+            'Session state persistence inside Streamlit workflows',
         ],
         metrics: [
             { num: '3', lbl: 'AI Agents' },
             { num: '75%', lbl: 'Match Threshold' },
-            { num: '100%', lbl: 'Automated' },
+            { num: 'Auto', lbl: 'Zoom Scheduling' },
         ],
         outcomes: [
-            'Streamlined the recruitment process, reducing screening time drastically.',
-            'Ensured consistent and prompt communication with all candidates.',
+            'Streamlined initial resume screening and automated candidate outreach and interview scheduling.',
         ],
         links: [
-            { lbl: 'VISIT LIVE APP', url: 'https://ai-based-recruitment-system-umqhzrr7zfpyxd3ebpqwto.streamlit.app/' },
-            { lbl: 'GITHUB REPO', url: 'https://github.com/pratiksutar841/AI-Based-Recruitment-System' },
+            { lbl: 'LIVE DEMO', url: 'https://ai-based-recruitment-system-umqhzrr7zfpyxd3ebpqwto.streamlit.app/' },
+            { lbl: 'VIEW GITHUB', url: 'https://github.com/pratiksutar841/AI-Based-Recruitment-System' },
         ],
     },
 
     'modal-weather': {
-        num: '[ CASE STUDY — 03 ]',
+        num: '[ CASE STUDY — 06 ]',
         titleText: <>SKYCAST AI<br /><span>PLATFORM</span></>,
         tags: ['Python', 'FastAPI', 'Pandas', 'Matplotlib', 'Open-Meteo API'],
         problem: (
             <>
-                Needed an advanced industry-oriented weather intelligence platform capable of <em>real-time weather forecasting</em>, smart weather alert generation, and AI-powered climate analytics across multiple cities.
+                Built a weather intelligence platform capable of <em>real-time forecasting</em>, smart alert generation, and multi-city climate trend analytics backed by REST APIs.
             </>
         ),
         constraints: [
-            'Processing and visualizing live data from Open-Meteo API',
-            'Generating automated forecasting reports and charts',
-            'Predicting rain probabilities and analyzing humidity trends',
-            'Building a robust backend capable of offline simulation',
+            'Ingesting and transforming live weather feeds from Open-Meteo API',
+            'Generating automated forecast heatmaps and climate trend charts',
+            'Supporting offline simulation mode for reliable testing',
         ],
-        archTitle: 'ANALYTICS PIPELINE',
+        archTitle: 'CLIMATE ANALYTICS PIPELINE',
         archFlow: [
-            { label: 'OPEN-METEO', red: true },
+            { label: 'OPEN-METEO API', red: true },
             { label: 'FASTAPI BACKEND' },
-            { label: 'DATA PROCESSING (PANDAS)', red: true },
-            { label: 'AI INTELLIGENCE ENGINE' },
-            { label: 'VISUALIZATION (MATPLOTLIB)' },
-            { label: 'AUTOMATED REPORTS', green: true },
+            { label: 'PANDAS PROCESSING', red: true },
+            { label: 'TREND & ALERT ENGINE' },
+            { label: 'MATPLOTLIB CHARTS' },
+            { label: 'JSON & REPORTS', green: true },
         ],
         decisions: [
             {
-                q: 'Data Analysis Stack',
-                a: 'Utilized Pandas and NumPy for efficient numerical operations and data processing on large sets of weather data, ensuring accurate heatmap generation and climate trend analysis.',
+                q: 'Data Processing Stack',
+                a: 'Used Pandas and NumPy for efficient aggregation of multi-city temperature, rainfall probability, and humidity series.',
             },
             {
-                q: 'Backend Architecture',
-                a: 'Chose FastAPI with Uvicorn for its high performance and built-in Swagger UI documentation, making it easy to expose REST API endpoints for weather data consumption.',
+                q: 'API Design',
+                a: 'Chose FastAPI with Swagger UI documentation to expose clean endpoints for weather analytics and JSON report exports.',
             },
         ],
         quality: [
-            'Professional production architecture with robust error handling',
-            'Offline simulation mode for development and testing without API limits',
-            'Comprehensive automated report and JSON export generation',
+            'Offline simulation fallback when external API quotas are restricted',
+            'Automated chart generation and structured JSON export outputs',
         ],
         metrics: [
-            { num: 'Real-Time', lbl: 'Forecasting' },
-            { num: 'AI', lbl: 'Analytics' },
-            { num: 'Multi', lbl: 'City Support' },
+            { num: 'Live', lbl: 'Forecasting' },
+            { num: 'Multi', lbl: 'City Analytics' },
+            { num: 'REST', lbl: 'FastAPI Docs' },
         ],
         outcomes: [
-            'Delivered a powerful analytics system capable of smart alert generation.',
-            'Created dynamic forecast heatmaps and temperature/humidity visualizations.',
+            'Delivered multi-city climate visualizations, smart threshold alerts, and automated weather reports.',
         ],
         links: [
-            { lbl: 'GITHUB REPO', url: 'https://github.com/pratiksutar841/SkyCast-AI-Weather-Intelligence-Platform' },
-        ],
-    },
-
-    'modal-scraper': {
-        num: '[ CASE STUDY — 04 ]',
-        titleText: <>REVIEW<br /><span>SCRAPER & ANALYZER</span></>,
-        tags: ['Streamlit', 'Selenium', 'BeautifulSoup', 'VADER NLP', 'Plotly', 'MongoDB'],
-        problem: (
-            <>
-                Needed a complete end-to-end system to extract customer reviews from Myntra, save them into a database, and instantly visualize <em>customer sentiment and product insights</em> via an interactive dashboard.
-            </>
-        ),
-        constraints: [
-            'Automated extraction of product names, pricing, and reviews',
-            'Real-time NLP sentiment analysis without external API costs',
-            'Instant visualization of data using caching mechanisms',
-            'Robust data storage in a cloud-hosted MongoDB cluster',
-        ],
-        archTitle: 'DATA FLOW',
-        archFlow: [
-            { label: 'USER QUERY', red: true },
-            { label: 'SELENIUM CRAWLER' },
-            { label: 'BEAUTIFULSOUP PARSER', red: true },
-            { label: 'VADER NLP ENGINE' },
-            { label: 'MONGODB DATABASE' },
-            { label: 'STREAMLIT UI (PLOTLY)', green: true },
-        ],
-        decisions: [
-            {
-                q: 'Sentiment Analysis Strategy',
-                a: 'Implemented VADER Sentiment Analysis (NLTK-based) to automatically classify user reviews as Positive, Negative, or Neutral locally without relying on paid LLM APIs.',
-            },
-            {
-                q: 'Performance Optimization',
-                a: 'Leveraged Streamlit Caching so repeated searches for the same product load instantly from memory/DB without needing to re-scrape the live website.',
-            },
-        ],
-        quality: [
-            'Automated Chrome WebDriver management for headless scraping',
-            'Interactive, beautiful Plotly charts for data visualization',
-            'End-to-end integration from raw HTML parsing to database storage',
-        ],
-        metrics: [
-            { num: 'NLP', lbl: 'Sentiment Analysis' },
-            { num: 'Auto', lbl: 'Web Scraping' },
-            { num: 'Live', lbl: 'Dashboards' },
-        ],
-        links: [
-            { lbl: 'GITHUB REPO', url: 'https://github.com/pratiksutar841/Myntra-Review-Scrapper' },
+            { lbl: 'VIEW GITHUB', url: 'https://github.com/pratiksutar841/SkyCast-AI-Weather-Intelligence-Platform' },
         ],
     },
 }

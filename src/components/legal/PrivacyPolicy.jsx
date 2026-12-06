@@ -12,7 +12,7 @@ export default function PrivacyPolicy() {
                 <li><strong>Website Owner:</strong> Pratik Sutar</li>
                 <li><strong>Based In:</strong> India</li>
                 <li><strong>Contact Email:</strong> pratiksutar841@gmail.com</li>
-                <li><strong>Domain:</strong> pratiksutar841.github.io</li>
+                <li><strong>Domain:</strong> pratik-portfolio-flame.vercel.app</li>
             </ul>
 
             <h2>Introduction</h2>
@@ -20,7 +20,7 @@ export default function PrivacyPolicy() {
 
             <h2>Our Commitment</h2>
             <p>
-                I, <strong>Pratik Sutar</strong> ("I", "me", "my"), am committed to protecting your privacy and ensuring transparency in how your data is handled. This Privacy Policy applies to all visitors and users of <strong>pratiksutar841.github.io</strong> and its subdomains.
+                I, <strong>Pratik Sutar</strong> ("I", "me", "my"), am committed to protecting your privacy and ensuring transparency in how your data is handled. This Privacy Policy applies to all visitors and users of <strong>pratik-portfolio-flame.vercel.app</strong> and its subdomains.
             </p>
 
             <h2>Scope of Policy</h2>

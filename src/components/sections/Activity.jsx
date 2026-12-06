@@ -60,7 +60,10 @@ export default function Activity() {
                 const ghData = await ghRes.json()
                 const ghContribRes = await fetch('https://github-contributions-api.deno.dev/pratiksutar841.json')
                 const ghContribData = await ghContribRes.json()
-                setGhStats({ repos: ghData.public_repos || '40+', total: ghContribData.totalContributions || '1200+' })
+                setGhStats({
+                    repos: ghData.public_repos ?? '—',
+                    total: ghContribData.totalContributions ?? '—'
+                })
 
                 // Fetch LeetCode
                 const leetRes = await fetch('https://leetcode-api-faisalshohag.vercel.app/pratiksutar841')
@@ -102,7 +105,7 @@ export default function Activity() {
             <div className="section-inner">
 
                 <div className="section-head rev-target">
-                    <span className="section-num">05</span>
+                    <span className="section-num">06</span>
                     <h2 className="section-heading">
                         PLATFORM <span>HUB</span>
                     </h2>

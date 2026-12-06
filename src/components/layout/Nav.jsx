@@ -91,13 +91,12 @@ export default function Nav() {
         if (pathname === '/') {
             scrollToHref(e, href)
         } else {
-            // e.preventDefault() is implicitly not called if we want normal navigation,
-            // but scrollToHref calls it. So we handle it here:
             e.preventDefault()
-            navigate('/' + href)
-            // Note: Router will handle the scroll to anchor if we use HashRouter or similar,
-            // but here we might need a timeout or a side effect in App/Shell.
-            // For now, simplify: navigate back to base.
+            navigate('/')
+            setTimeout(() => {
+                const target = document.querySelector(href)
+                if (target) target.scrollIntoView({ behavior: 'smooth' })
+            }, 80)
         }
         setMenuOpen(false)
     }
@@ -106,7 +105,7 @@ export default function Nav() {
 
     return (
         <>
-            <nav id="main-nav" className={`${hidden ? 'nav-hidden' : ''}`} style={{ backdropFilter: 'blur(20px)', WebkitBackdropFilter: 'blur(20px)', background: 'rgba(5, 5, 5, 0.4)' }}>
+            <nav id="main-nav" className={`${hidden ? 'nav-hidden' : ''}`}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '1.25rem' }}>
                     <Link
                         to="/"
@@ -119,9 +118,9 @@ export default function Nav() {
                             alt="PS Logo"
                         />
                     </Link>
-                    <div className="nav-tag" style={{ background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)' }}>
-                        <div className="nav-tag-dot" style={{ background: '#22c55e', boxShadow: '0 0 10px #22c55e', animation: 'pulseLight 2s infinite' }} />
-                        <span style={{ color: '#fff', fontWeight: '600' }}>Open for AI & Backend Opportunities</span>
+                    <div className="nav-tag">
+                        <div className="nav-tag-dot" />
+                        <span>Open to Data &amp; Analytics · UAE</span>
                     </div>
                 </div>
 
@@ -158,6 +157,8 @@ export default function Nav() {
                 <button
                     className={`nav-hamburger${menuOpen ? ' open' : ''}`}
                     onClick={() => setMenuOpen(o => !o)}
+                    aria-label="Toggle navigation menu"
+                    aria-expanded={menuOpen}
                 >
                     <span /><span /><span />
                 </button>

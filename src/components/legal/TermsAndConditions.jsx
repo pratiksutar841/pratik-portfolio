@@ -9,7 +9,7 @@ export default function TermsAndConditions() {
 
             <h2>Binding Agreement</h2>
             <p>
-                These Terms & Conditions ("Terms") constitute a legally binding contract between you ("User", "You") and <strong>Pratik Sutar</strong> ("Owner", "I", "Me"). By accessing, browsing, or using <strong>pratiksutar841.github.io</strong> and its subdomains, you acknowledge that you have read, understood, and unconditionally agree to be bound by these Terms.
+                These Terms &amp; Conditions ("Terms") constitute a legally binding contract between you ("User", "You") and <strong>Pratik Sutar</strong> ("Owner", "I", "Me"). By accessing, browsing, or using <strong>pratik-portfolio-flame.vercel.app</strong> and its subdomains, you acknowledge that you have read, understood, and unconditionally agree to be bound by these Terms.
             </p>
 
             <h2>Legal Capacity</h2>

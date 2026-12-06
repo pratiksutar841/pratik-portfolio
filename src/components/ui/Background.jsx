@@ -1,9 +1,11 @@
-import { useEffect, useRef } from 'react'
+import { useEffect } from 'react'
 import { motion, useMotionValue, useSpring } from 'framer-motion'
 import Particles, { ParticlesProvider } from "@tsparticles/react"
 import { loadSlim } from "@tsparticles/slim"
+import { useThemeContext } from '../../context/ThemeContext'
 
 export default function Background() {
+    const { theme } = useThemeContext()
     const mouseX = useMotionValue(0)
     const mouseY = useMotionValue(0)
 
@@ -25,7 +27,7 @@ export default function Background() {
     }, [mouseX, mouseY])
 
     return (
-        <div className="fixed inset-0 z-[-1] pointer-events-none overflow-hidden bg-[#020202]">
+        <div className={`fixed inset-0 z-[-1] pointer-events-none overflow-hidden ${theme === 'dark' ? 'bg-[#020202]' : 'bg-[var(--bg)]'}`}>
             
             {/* Layer 2: Noise Texture */}
             <div className="absolute inset-0 opacity-[0.15] mix-blend-overlay" style={{
@@ -104,7 +106,7 @@ export default function Background() {
             <div className="absolute inset-0 bg-gradient-to-br from-white/[0.02] to-transparent mix-blend-overlay pointer-events-none" />
 
             {/* Layer 9: Gradient Mesh */}
-            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#00000000] to-[#050505] opacity-80" />
+            <div className={`absolute inset-0 bg-gradient-to-b from-transparent via-transparent ${theme === 'dark' ? 'to-[#050505]' : 'to-[var(--bg)]'} opacity-80`} />
 
             {/* Layer 10: Mouse Spotlight */}
             <motion.div 

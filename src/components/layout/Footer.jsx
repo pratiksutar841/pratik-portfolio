@@ -2,12 +2,11 @@ import { Link } from 'react-router-dom'
 import { SOCIAL_LINKS } from '../../data/socialLinks'
 
 /**
- * Premium Multi-column Card Footer.
- * Matches the 'Parth' reference design with a rounded card and organized links.
+ * Multi-column Card Footer.
  */
 export default function Footer() {
     const SOCIALS = SOCIAL_LINKS.filter(link =>
-        ['GitHub', 'LinkedIn', 'WhatsApp', 'Instagram', 'Facebook'].includes(link.label)
+        ['GitHub', 'LinkedIn', 'Gmail', 'WhatsApp'].includes(link.label)
     )
 
     return (
@@ -17,18 +16,16 @@ export default function Footer() {
                 <div className="f-left">
                     <Link to="/" className="f-logo">PRATIK</Link>
                     <p className="f-desc">
-                        Building digital experiences that matter, one line of code at a time.
-                        Crafting interfaces that feel alive, solving problems that make a difference,
-                        and turning ideas into reality. Every pixel has a purpose.
-                        Every interaction tells a story.
+                        Computer Science graduate focused on Data Analytics, Business Intelligence,
+                        Data Quality, Data Engineering, and AI-Powered Analytical Solutions.
+                        Transforming raw datasets into measurable business value for UAE and global teams.
                     </p>
                 </div>
 
                 {/* Vertical Link Columns */}
                 <div className="f-columns">
-                    {/* General */}
                     <div className="f-col">
-                        <h4>General</h4>
+                        <h4>Profile</h4>
                         <ul>
                             <li><a href="#hero">Home</a></li>
                             <li><a href="#about">About</a></li>
@@ -37,38 +34,44 @@ export default function Footer() {
                         </ul>
                     </div>
 
-                    {/* About */}
                     <div className="f-col">
-                        <h4>Focus</h4>
+                        <h4>Portfolio</h4>
                         <ul>
                             <li><a href="#projects">Projects</a></li>
-                            <li><a href="#activity">Activity</a></li>
+                            <li><a href="#credentials">Credentials</a></li>
+                            <li><a href="#resume">Resume</a></li>
                             <li><a href="#contact">Contact</a></li>
                         </ul>
                     </div>
 
-                    {/* Projects / Startup (adapted) */}
                     <div className="f-col">
-                        <h4>Social</h4>
+                        <h4>Connect</h4>
                         <ul>
-                            {SOCIALS.slice(0, 3).map(s => (
-                                <li key={s.label}><a href={s.href} target="_blank" rel="noreferrer">{s.label}</a></li>
+                            {SOCIALS.map(s => (
+                                <li key={s.label}>
+                                    <a
+                                        href={s.href}
+                                        target={s.href.startsWith('http') ? '_blank' : undefined}
+                                        rel={s.href.startsWith('http') ? 'noreferrer' : undefined}
+                                    >
+                                        {s.label}
+                                    </a>
+                                </li>
                             ))}
                         </ul>
                     </div>
 
-                    {/* Legal */}
                     <div className="f-col">
                         <h4>Legal</h4>
                         <ul>
                             <li><Link to="/privacy">Privacy Policy</Link></li>
-                            <li><Link to="/terms">Terms & Conditions</Link></li>
+                            <li><Link to="/terms">Terms &amp; Conditions</Link></li>
                         </ul>
 
                         <div className="f-dmca">
                             <div className="dmca-badge">DMCA PROTECTED</div>
                             <p className="f-legal-note">
-                                This site is protected. Read our <Link to="/privacy">Privacy Policy</Link> & <Link to="/terms">Terms</Link>.
+                                This site is protected. Read our <Link to="/privacy">Privacy Policy</Link> &amp; <Link to="/terms">Terms</Link>.
                             </p>
                         </div>
                     </div>
@@ -86,10 +89,11 @@ export default function Footer() {
                         <a
                             key={link.label}
                             href={link.href}
-                            target="_blank"
-                            rel="noopener noreferrer"
+                            target={link.href.startsWith('http') ? '_blank' : undefined}
+                            rel={link.href.startsWith('http') ? 'noopener noreferrer' : undefined}
                             className="f-social-link"
                             title={link.label}
+                            aria-label={link.label}
                         >
                             <img
                                 src={link.icon}

@@ -44,17 +44,11 @@ function MetricBar({ metrics }) {
 
 /* ── main Modal component ── */
 
-/**
- * Renders a single case-study modal.
- * Reads `openModalId` / `closeModal` from ModalContext.
- * @param {{ id: string }} props
- */
 export default function Modal({ id }) {
     const { openModalId, closeModal } = useModalContext()
     const isOpen = openModalId === id
     const data = MODAL_DATA[id]
 
-    // ESC key  – handled globally in useKeyboardNav, but keep local fallback
     useEffect(() => {
         if (!isOpen) return
         const handler = e => { if (e.key === 'Escape') closeModal() }
@@ -73,7 +67,7 @@ export default function Modal({ id }) {
             onClick={e => { if (e.target === e.currentTarget) closeModal() }}
         >
             <div className="modal-box">
-                <button className="modal-close" onClick={closeModal}>✕ Close</button>
+                <button type="button" className="modal-close" onClick={closeModal}>✕ Close</button>
 
                 {/* Header */}
                 <div className="modal-header">
@@ -84,21 +78,35 @@ export default function Modal({ id }) {
                             <span key={t} className="modal-tag">{t}</span>
                         ))}
                     </div>
+                    {data.links && data.links.length > 0 && (
+                        <div className="modal-links-row">
+                            {data.links.map(link => (
+                                <a
+                                    key={link.lbl}
+                                    href={link.url}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="proj-action-btn primary"
+                                >
+                                    {link.lbl} ↗
+                                </a>
+                            ))}
+                        </div>
+                    )}
                 </div>
 
                 {/* Body */}
                 <div className="modal-body">
                     <div className="modal-grid">
-
-                        {/* Problem */}
+                        {/* Problem / Overview */}
                         <div>
-                            <div className="modal-section-label">The Problem</div>
+                            <div className="modal-section-label">Overview &amp; Problem</div>
                             <p className="modal-text">{data.problem}</p>
                         </div>
 
-                        {/* Constraints */}
+                        {/* Key Features / Constraints */}
                         <div>
-                            <div className="modal-section-label">Constraints</div>
+                            <div className="modal-section-label">Key Capabilities</div>
                             <ul className="modal-bullets">
                                 {data.constraints.map((c, i) => <li key={i}>{c}</li>)}
                             </ul>
@@ -115,7 +123,7 @@ export default function Modal({ id }) {
 
                         {/* Key Decisions */}
                         <div>
-                            <div className="modal-section-label">Key Decisions</div>
+                            <div className="modal-section-label">Technical Decisions</div>
                             <div className="modal-decision-list">
                                 {data.decisions.map((d, i) => (
                                     <div key={i} className="decision-item">
@@ -126,11 +134,14 @@ export default function Modal({ id }) {
                             </div>
                         </div>
 
-                        {/* Quality & Testing */}
+                        {/* Quality & Outcomes */}
                         <div>
-                            <div className="modal-section-label">Quality & Testing</div>
+                            <div className="modal-section-label">Quality &amp; Outcomes</div>
                             <ul className="modal-bullets">
                                 {data.quality.map((q, i) => <li key={i}>{q}</li>)}
+                                {data.outcomes && data.outcomes.map((o, i) => (
+                                    <li key={`out-${i}`}>{o}</li>
+                                ))}
                             </ul>
                         </div>
 
@@ -138,7 +149,6 @@ export default function Modal({ id }) {
                         <div className="modal-full">
                             <MetricBar metrics={data.metrics} />
                         </div>
-
                     </div>
                 </div>
             </div>

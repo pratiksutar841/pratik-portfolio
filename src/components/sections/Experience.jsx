@@ -16,8 +16,6 @@ export default function Experience() {
         if (!sectionRef.current) return
 
         const ctx = gsap.context(() => {
-            // 1. Animate the Vertical Glowing Line
-            // This line stays pinned or grows as the user scrolls through the container.
             gsap.to(progressRef.current, {
                 height: '100%',
                 ease: 'none',
@@ -29,7 +27,6 @@ export default function Experience() {
                 }
             })
 
-            // 2. Animate items and dots based on presence in viewport
             const items = gsap.utils.toArray('.exp-item')
             items.forEach((item, idx) => {
                 gsap.to(item, {
@@ -44,15 +41,15 @@ export default function Experience() {
                     }
                 })
 
-                // Entrance reveal for each card
                 gsap.from(item.querySelector('.exp-content'), {
                     x: idx % 2 === 0 ? 50 : -50,
                     opacity: 0,
-                    duration: 1,
+                    duration: 0.9,
                     ease: 'power3.out',
                     scrollTrigger: {
                         trigger: item,
                         start: 'top 90%',
+                        once: true,
                     }
                 })
             })
@@ -67,15 +64,12 @@ export default function Experience() {
                 <div className="section-head rev">
                     <span className="section-num">04</span>
                     <h2 className="section-heading">
-                        EXPERIENCE <span>TIMELINE</span>
+                        PROFESSIONAL <span>EXPERIENCE</span>
                     </h2>
                 </div>
 
                 <div className="exp-container">
-                    {/* The static Track */}
                     <div className="exp-timeline-line"></div>
-
-                    {/* The growing Glow */}
                     <div className="exp-timeline-progress" ref={progressRef}></div>
 
                     <div className="exp-timeline-items">
@@ -83,7 +77,12 @@ export default function Experience() {
                             <div key={idx} className="exp-item">
                                 <div className="exp-dot"></div>
                                 <div className="exp-content">
-                                    <span className="exp-period">{item.period}</span>
+                                    <div className="exp-meta-row">
+                                        <span className="exp-period">{item.period}</span>
+                                        {item.employmentType && (
+                                            <span className="exp-type-badge">{item.employmentType}</span>
+                                        )}
+                                    </div>
                                     <h3 className="exp-role">{item.role}</h3>
                                     <span className="exp-company">{item.company}</span>
 

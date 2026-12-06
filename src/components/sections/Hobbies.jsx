@@ -5,95 +5,95 @@ import { motion, AnimatePresence } from 'framer-motion'
 
 gsap.registerPlugin(ScrollTrigger)
 
-const TABS = ['AI Engineering', 'Building Products', 'Forex Automation', 'Continuous Learning']
+const TABS = ['Data Analytics & BI', 'Data Quality & Ops', 'AI-Powered Analytics', 'Data Engineering']
 
 const INTERESTS_DATA = {
-    'AI Engineering': {
+    'Data Analytics & BI': {
         color: '#0096ff',
         featured: {
-            title: 'Intelligent Autonomous Agents',
-            sub: 'LLMs · RAG · Vector DBs',
-            emoji: '🧠',
-            note: 'Building systems that can think, plan, and execute complex workflows without human intervention.'
+            title: 'Decision-Ready Business Intelligence',
+            sub: 'Power BI · Tableau · Advanced Excel · Python',
+            emoji: '📊',
+            note: 'Transforming complex multi-domain datasets into interactive KPI dashboards, executive reports, and clear business insights.'
         },
         items: [
-            { title: 'Generative AI', sub: 'OpenAI, Anthropic, Gemini', emoji: '✨' },
-            { title: 'Agentic Workflows', sub: 'LangChain, Phidata', emoji: '🤖' },
-            { title: 'Data Pipelines', sub: 'ETL, Embeddings, Pinecone', emoji: '📊' },
-            { title: 'Model Tuning', sub: 'Prompt Engineering, RAG', emoji: '🎯' },
+            { title: 'Exploratory Data Analysis', sub: 'Pandas, NumPy, Plotly', emoji: '🔍' },
+            { title: 'KPI Reporting & Dashboards', sub: 'Power BI, Tableau, Streamlit', emoji: '📈' },
+            { title: 'Statistical Analysis', sub: 'Trend, Correlation & Hypothesis Checks', emoji: '📐' },
+            { title: 'Data Visualization', sub: 'Interactive Storytelling & Clarity', emoji: '🎨' },
         ],
         skillCard: {
-            icon: '🤖',
-            title: 'AI Architect',
-            badge: '✦ Advanced',
-            desc: 'Designing and deploying intelligent agents that solve real-world problems using state-of-the-art Large Language Models.',
-            tags: ['Python', 'LLMs', 'LangChain', 'Phidata', 'RAG', 'Vector DBs']
+            icon: '📊',
+            title: 'Analytics & BI Focus',
+            badge: '✦ Core Domain',
+            desc: 'Leveraging Python, SQL, Power BI, Tableau, and Advanced Excel to turn raw operational data into measurable business outcomes.',
+            tags: ['Power BI', 'Tableau', 'Advanced Excel', 'Pandas', 'Plotly', 'KPI Reporting']
         }
     },
-    'Building Products': {
+    'Data Quality & Ops': {
         color: '#27AE60',
         featured: {
-            title: 'Scalable Backend Systems',
-            sub: 'FastAPI · Django · PostgreSQL',
-            emoji: '🏗️',
-            note: 'Crafting robust APIs and microservices designed to handle high concurrency and massive data loads.'
+            title: 'High-Accuracy Data Operations',
+            sub: '200+ Daily Cases · 95% Quality Score',
+            emoji: '✅',
+            note: 'Ensuring catalog integrity, anomaly resolution, and consistent validation across high-volume operational workflows.'
         },
         items: [
-            { title: 'API Design', sub: 'RESTful, GraphQL, WebSockets', emoji: '🔌' },
-            { title: 'Database Optimization', sub: 'PostgreSQL, Redis, ClickHouse', emoji: '💽' },
-            { title: 'System Architecture', sub: 'Microservices, Monoliths', emoji: '📐' },
-            { title: 'Security & Auth', sub: 'JWT, OAuth, RBAC', emoji: '🔒' },
+            { title: 'Catalog Data Validation', sub: 'Accuracy & Consistency Checks', emoji: '🛡️' },
+            { title: 'Operational Analytics', sub: 'Throughput & SLA Tracking', emoji: '⚡' },
+            { title: 'AI-Enabled Verification', sub: 'Internal Automation & Audits', emoji: '🤖' },
+            { title: 'Data Cleaning & Integrity', sub: 'Standardization & Error Detection', emoji: '🧹' },
         ],
         skillCard: {
-            icon: '⚙️',
-            title: 'Backend Developer',
-            badge: '✦ Expert',
-            desc: 'Building the invisible engines that power modern web applications, ensuring they are fast, secure, and highly available.',
-            tags: ['FastAPI', 'Django', 'PostgreSQL', 'Redis', 'System Design']
+            icon: '🛡️',
+            title: 'Data Quality Specialist',
+            badge: '✦ Production Ops',
+            desc: 'Processing 200+ catalog cases daily for Amazon Operations at Apidel Technologies while maintaining a 95% quality score.',
+            tags: ['Data Quality', 'Data Validation', 'Data Operations', 'Operational Analytics', 'AI Tools']
         }
     },
-    'Forex Automation': {
+    'AI-Powered Analytics': {
+        color: '#a855f7',
+        featured: {
+            title: 'Predictive & Conversational Analytics',
+            sub: 'Scikit-learn · Statsmodels · Google Gemini API',
+            emoji: '🧠',
+            note: 'Combining classical forecasting and clustering with generative AI to accelerate insight discovery and scenario analysis.'
+        },
+        items: [
+            { title: 'Time-Series Forecasting', sub: 'Statsmodels, Predictive Modeling', emoji: '⏱️' },
+            { title: 'Anomaly Detection', sub: 'Isolation Forest, Threshold Alerts', emoji: '🚨' },
+            { title: 'Customer Segmentation', sub: 'K-Means Clustering & Profiling', emoji: '🎯' },
+            { title: 'Conversational BI', sub: 'Google Gemini API Integration', emoji: '✨' },
+        ],
+        skillCard: {
+            icon: '🧠',
+            title: 'AI Analytics Developer',
+            badge: '✦ Flagship Focus',
+            desc: 'Built Insight360 AI across nine industry domains, pairing automated EDA and forecasting with conversational AI insights.',
+            tags: ['Scikit-learn', 'Statsmodels', 'Gemini API', 'Forecasting', 'Clustering', 'Anomaly Detection']
+        }
+    },
+    'Data Engineering': {
         color: '#F5A623',
         featured: {
-            title: 'Algorithmic Trading Systems',
-            sub: 'Pine Script · TradingView · Webhooks',
-            emoji: '📈',
-            note: 'Translating complex market strategies into automated, high-precision trading indicators and execution bots.'
+            title: 'Reliable Ingestion & SQL Performance',
+            sub: '50K+ Daily Records · 35% Faster SQL',
+            emoji: '⚙️',
+            note: 'Designing structured MySQL schemas, ETL workflows, and Django/FastAPI data pipelines built for scale and speed.'
         },
         items: [
-            { title: 'Custom Indicators', sub: 'Pine Script v5', emoji: '📊' },
-            { title: 'Strategy Backtesting', sub: 'Historical Data Analysis', emoji: '⏪' },
-            { title: 'Webhook Integration', sub: 'TradingView to FastAPI', emoji: '🔗' },
-            { title: 'Market Analytics', sub: 'Price Action, Momentum', emoji: '💹' },
+            { title: 'Data Ingestion APIs', sub: 'Django REST Framework, FastAPI', emoji: '🔌' },
+            { title: 'SQL Optimization', sub: 'Query Tuning & Indexing (35% Gain)', emoji: '🚀' },
+            { title: 'ETL & Data Modeling', sub: 'MySQL, SQL Server, Structured Flows', emoji: '🗄️' },
+            { title: 'API Integration', sub: 'Automated External Data Feeds', emoji: '🔗' },
         ],
         skillCard: {
-            icon: '📉',
-            title: 'Quant Developer',
-            badge: '✦ Specialized',
-            desc: 'Developing technical indicators and automated signal generators to identify high-probability trading setups in the Forex market.',
-            tags: ['TradingView', 'Pine Script', 'Forex', 'Algorithms', 'Webhooks']
-        }
-    },
-    'Continuous Learning': {
-        color: '#9B59B6',
-        featured: {
-            title: 'Emerging Technologies',
-            sub: 'Cloud · DevOps · Infrastructure',
-            emoji: '🚀',
-            note: 'Constantly exploring new paradigms to build better, faster, and more resilient software systems.'
-        },
-        items: [
-            { title: 'Containerization', sub: 'Docker, Kubernetes', emoji: '🐳' },
-            { title: 'Cloud Platforms', sub: 'AWS, GCP Deployments', emoji: '☁️' },
-            { title: 'CI/CD Pipelines', sub: 'GitHub Actions, Jenkins', emoji: '🔄' },
-            { title: 'Monitoring', sub: 'Grafana, Prometheus', emoji: '👀' },
-        ],
-        skillCard: {
-            icon: '📚',
-            title: 'Tech Explorer',
-            badge: '✦ Always Learning',
-            desc: 'A strong believer in the growth mindset. I dedicate time to mastering modern deployment strategies and cloud infrastructure.',
-            tags: ['Docker', 'AWS', 'Linux', 'CI/CD', 'Cloud Architecture']
+            icon: '🗄️',
+            title: 'Data & Backend Pipelines',
+            badge: '✦ Verified Impact',
+            desc: 'Engineered data ingestion APIs and MySQL optimizations at Markytics.AI for Smart Collect 2.0 handling 50,000+ daily records.',
+            tags: ['MySQL', 'SQL Server', 'ETL Workflows', 'Django', 'FastAPI', 'SQL Optimization']
         }
     }
 }
@@ -103,11 +103,10 @@ export default function Hobbies() {
     const [activeIdx, setActiveIdx] = useState(0)
     const sectionRef = useRef(null)
     const intervalRef = useRef(null)
-    
+
     const currentData = INTERESTS_DATA[activeTab]
     const items = currentData.items
 
-    // Auto-slide every 5 seconds
     useEffect(() => {
         intervalRef.current = setInterval(() => {
             setActiveIdx(i => (i + 1) % items.length)
@@ -120,68 +119,65 @@ export default function Hobbies() {
         setActiveTab(tab)
         setActiveIdx(0)
         clearInterval(intervalRef.current)
-        intervalRef.current = setInterval(() => {
-            setActiveIdx(prev => (prev + 1) % items.length)
-        }, 5000)
     }
 
     const selectItem = (i) => {
         setActiveIdx(i)
         clearInterval(intervalRef.current)
-        intervalRef.current = setInterval(() => {
-            setActiveIdx(prev => (prev + 1) % items.length)
-        }, 5000)
     }
 
-    // Entrance animation
     useEffect(() => {
         if (!sectionRef.current) return
-        gsap.fromTo(
-            sectionRef.current.querySelectorAll('.rev-item'),
-            { opacity: 0, y: 30 },
-            {
-                opacity: 1, y: 0,
-                duration: 0.9,
-                stagger: 0.1,
-                scrollTrigger: { trigger: sectionRef.current, start: 'top 80%' }
-            }
-        )
+        const ctx = gsap.context(() => {
+            gsap.fromTo(
+                sectionRef.current.querySelectorAll('.rev-item'),
+                { opacity: 0, y: 24 },
+                {
+                    opacity: 1,
+                    y: 0,
+                    duration: 0.8,
+                    stagger: 0.08,
+                    scrollTrigger: { trigger: sectionRef.current, start: 'top 85%', once: true }
+                }
+            )
+        }, sectionRef)
+
+        return () => ctx.revert()
     }, [])
 
     return (
         <div className="section-wrap" id="interests" ref={sectionRef}>
             <div className="section-inner">
-                {/* Header */}
                 <div className="section-head rev-item">
-                    <span className="section-num">06</span>
+                    <span className="section-num">07</span>
                     <h2 className="section-heading">
-                        MY <span>EXPERTISE</span>
+                        CORE <span>DOMAINS</span>
                     </h2>
                     <p className="section-sub">
-                        The domains that feed my curiosity and drive my engineering.
+                        Where Data Analytics, Business Intelligence, Data Quality, and AI-Powered Engineering intersect.
                     </p>
                 </div>
 
                 <div className="hobbies-grid">
-                    {/* ── Left: Media Showcase ── */}
+                    {/* Left: Domain Showcase */}
                     <div className="hb-media-panel rev-item">
-                        {/* Tabs */}
                         <div className="hb-tabs">
                             {TABS.map(tab => (
                                 <button
                                     key={tab}
+                                    type="button"
                                     className={`hb-tab${activeTab === tab ? ' active' : ''}`}
                                     onClick={() => switchTab(tab)}
                                     style={{
                                         position: 'relative',
-                                        color: activeTab === tab ? '#fff' : 'var(--muted)',
+                                        color: activeTab === tab ? 'var(--text)' : 'var(--muted)',
                                         overflow: 'hidden'
                                     }}
                                 >
                                     {activeTab === tab && (
                                         <motion.div
                                             layoutId="active-tab-bg"
-                                            style={{ 
+                                            style={{
                                                 position: 'absolute',
                                                 top: 0, left: 0, right: 0, bottom: 0,
                                                 background: `linear-gradient(90deg, ${INTERESTS_DATA[tab].color}30, transparent)`,
@@ -197,14 +193,13 @@ export default function Hobbies() {
                             ))}
                         </div>
 
-                        {/* Featured Card */}
                         <AnimatePresence mode="wait">
                             <motion.div
                                 key={activeTab + "-feature"}
-                                initial={{ opacity: 0, x: -20 }}
+                                initial={{ opacity: 0, x: -16 }}
                                 animate={{ opacity: 1, x: 0 }}
-                                exit={{ opacity: 0, x: 20 }}
-                                transition={{ duration: 0.3 }}
+                                exit={{ opacity: 0, x: 16 }}
+                                transition={{ duration: 0.25 }}
                                 className="hb-featured"
                                 style={{ '--accent': currentData.color }}
                             >
@@ -217,11 +212,11 @@ export default function Hobbies() {
                             </motion.div>
                         </AnimatePresence>
 
-                        {/* Item List */}
                         <div className="hb-item-list">
                             {items.map((item, i) => (
                                 <button
                                     key={i}
+                                    type="button"
                                     className={`hb-item${activeIdx === i ? ' active' : ''}`}
                                     onClick={() => selectItem(i)}
                                     style={{ '--accent': currentData.color }}
@@ -241,21 +236,21 @@ export default function Hobbies() {
                         </div>
                     </div>
 
-                    {/* ── Right: Skills ── */}
+                    {/* Right: Domain Highlight Card */}
                     <div className="hb-skills-panel rev-item" style={{ display: 'flex', flexDirection: 'column' }}>
                         <AnimatePresence mode="wait">
-                            <motion.div 
+                            <motion.div
                                 key={activeTab + "-skill"}
-                                initial={{ opacity: 0, y: 20 }}
+                                initial={{ opacity: 0, y: 16 }}
                                 animate={{ opacity: 1, y: 0 }}
-                                exit={{ opacity: 0, y: -20 }}
-                                transition={{ duration: 0.4, delay: 0.1 }}
+                                exit={{ opacity: 0, y: -16 }}
+                                transition={{ duration: 0.3 }}
                                 className="hb-skill-card"
-                                style={{ 
-                                    flex: 1, 
-                                    display: 'flex', 
-                                    flexDirection: 'column', 
-                                    height: '100%', 
+                                style={{
+                                    flex: 1,
+                                    display: 'flex',
+                                    flexDirection: 'column',
+                                    height: '100%',
                                     '--accent': currentData.color,
                                     borderTop: `2px solid ${currentData.color}50`
                                 }}
@@ -273,11 +268,10 @@ export default function Hobbies() {
                                     <p className="hb-skill-desc" style={{ marginBottom: '2rem' }}>
                                         {currentData.skillCard.desc}
                                     </p>
-                                    
-                                    {/* Tags/Skills list */}
+
                                     <div className="hb-instrument-tags" style={{ marginTop: 'auto', display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
                                         {currentData.skillCard.tags.map(tag => (
-                                            <span key={tag} className="hb-tag" style={{ border: '1px solid rgba(255,255,255,0.1)', padding: '0.4rem 0.8rem', borderRadius: '20px', fontSize: '0.75rem' }}>
+                                            <span key={tag} className="hb-tag" style={{ border: '1px solid var(--border2)', padding: '0.4rem 0.8rem', borderRadius: '20px', fontSize: '0.75rem' }}>
                                                 {tag}
                                             </span>
                                         ))}
@@ -287,7 +281,6 @@ export default function Hobbies() {
                         </AnimatePresence>
                     </div>
                 </div>
-
             </div>
         </div>
     )
